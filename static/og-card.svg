@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#11141a"/>
+  <path d="M0 3H1200" stroke="#4165ff" stroke-width="6"/>
+  <g opacity=".13" stroke="#aab1c0">
+    <path d="M720 0V630M792 0V630M864 0V630M936 0V630M1008 0V630M1080 0V630M1152 0V630"/>
+    <path d="M672 54H1200M672 126H1200M672 198H1200M672 270H1200M672 342H1200M672 414H1200M672 486H1200M672 558H1200"/>
+  </g>
+  <path d="M820 165C925 89 1085 146 1100 279S970 480 824 409" fill="none" stroke="#52616f" stroke-width="2"/>
+  <path d="M820 165C828 273 880 363 1026 397" fill="none" stroke="#4165ff" stroke-width="3"/>
+  <circle cx="820" cy="165" r="11" fill="#11141a" stroke="#91a5ff" stroke-width="4"/>
+  <circle cx="1026" cy="397" r="11" fill="#4165ff"/>
+  <text x="78" y="103" fill="#91a5ff" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" letter-spacing="4">TEERAPOL SAENGSUKHIRAN</text>
+  <text x="78" y="260" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="76" font-weight="650">Machine Learning</text>
+  <text x="78" y="347" fill="#b6c3ff" font-family="Arial, Helvetica, sans-serif" font-size="76" font-weight="400">Researcher</text>
+  <text x="82" y="472" fill="#a9b0bd" font-family="Arial, Helvetica, sans-serif" font-size="24">Models, evaluation, and auditable AI-assisted research.</text>
+  <text x="82" y="550" fill="#68707e" font-family="Arial, Helvetica, sans-serif" font-size="18">BANGKOK · FINDINGS OF ACL 2026</text>
+</svg>

@@ -1,0 +1,176 @@
+{{ define "main" }}
+{{ $research := hugo.Data.research }}
+
+<section class="hero" aria-labelledby="hero-title">
+  <div class="hero-gridlines" aria-hidden="true"></div>
+  <div class="wrap hero-layout">
+    <div class="hero-main">
+      <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span>Machine Learning Researcher · Bangkok</p>
+      <h1 id="hero-title"><span>Teerapol</span> Saengsukhiran</h1>
+      <p class="hero-thesis">I study how foundation models acquire, use, and distort knowledge—and how AI-assisted research can remain accountable to evidence.</p>
+      <p class="hero-role">M.Eng. student in Computer Engineering at Chulalongkorn University. First author at Findings of ACL 2026.</p>
+      <div class="hero-actions">
+        <a class="button button-primary" href="#publications">View research <span aria-hidden="true">↓</span></a>
+        <a class="button button-inverse" href="{{ "/agenda/" | relURL }}">Research agenda <span aria-hidden="true">↗</span></a>
+        <a class="button button-text" href="{{ "cv/Teerapol_Saengsukhiran_CV.pdf" | relURL }}">Download CV <span aria-hidden="true">↓</span></a>
+      </div>
+      <nav class="hero-links" aria-label="Professional profiles">
+        <a href="{{ .Site.Params.links.github }}" target="_blank" rel="me noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+        <a href="{{ .Site.Params.links.scholar }}" target="_blank" rel="me noopener noreferrer">Scholar <span aria-hidden="true">↗</span></a>
+        <a href="{{ .Site.Params.links.linkedin }}" target="_blank" rel="me noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
+        <a href="{{ .Site.Params.links.linktree }}" target="_blank" rel="me noopener noreferrer">Linktree <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+
+    <aside class="research-brief" aria-label="Research profile at a glance">
+      <div class="brief-header"><span>Research brief</span><span>2026—</span></div>
+      <a class="brief-item" href="#publications">
+        <span class="brief-number">01</span>
+        <span><strong>Published research</strong><small>ACL Findings 2026 · first author</small></span>
+      </a>
+      <a class="brief-item" href="#current">
+        <span class="brief-number">02</span>
+        <span><strong>Current investigation</strong><small>ICL across model generations</small></span>
+      </a>
+      <a class="brief-item" href="{{ "/agenda/" | relURL }}">
+        <span class="brief-number">03</span>
+        <span><strong>Long-term direction</strong><small>Auditable autonomous research</small></span>
+      </a>
+      <div class="brief-note">
+        <span class="crosshair" aria-hidden="true"></span>
+        <p>Evaluation judgment<br>+ hands-on implementation</p>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<section class="section publications" id="publications" aria-labelledby="publications-title">
+  <div class="wrap section-layout">
+    <header class="section-sidebar">
+      <p class="section-index">01</p>
+      <p class="section-label">Publications</p>
+      <a class="sidebar-link" href="{{ .Site.Params.links.scholar }}" target="_blank" rel="noopener noreferrer">Google Scholar <span aria-hidden="true">↗</span></a>
+    </header>
+    <div class="section-body">
+      <div class="section-intro">
+        <h2 id="publications-title">Research that makes hidden assumptions inspectable.</h2>
+        <p>Two publications, from reproducible Thai language-model construction to a first-author study of cultural perspective in multimodal retrieval.</p>
+      </div>
+      <div class="publication-list">
+        {{ range $index, $publication := $research.publications }}
+        <article class="publication{{ if eq $index 0 }} publication-featured{{ end }}">
+          <div class="publication-year">
+            <span>{{ $publication.year }}</span>
+            <small>{{ $publication.status }}</small>
+          </div>
+          <div class="publication-content">
+            <div class="publication-meta"><span>{{ $publication.role }}</span><span>{{ $publication.venue }}</span><span>{{ $publication.pages }}</span></div>
+            <h3>{{ $publication.title }}</h3>
+            <p class="publication-summary">{{ $publication.summary }}</p>
+            <p class="publication-contribution"><strong>My relationship to the work</strong>{{ $publication.contribution }}</p>
+            {{ with $publication.plain_language }}<p class="publication-question">“{{ . }}”</p>{{ end }}
+            <div class="publication-links">
+              {{ range $publication.links }}
+              <a href="{{ .url }}" target="_blank" rel="noopener noreferrer">{{ .label }} <span aria-hidden="true">↗</span></a>
+              {{ end }}
+            </div>
+          </div>
+        </article>
+        {{ end }}
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section current-work" id="current" aria-labelledby="current-title">
+  <div class="wrap section-layout">
+    <header class="section-sidebar">
+      <p class="section-index">02</p>
+      <p class="section-label">Now</p>
+      <span class="status-label"><span class="status-dot" aria-hidden="true"></span>Ongoing</span>
+    </header>
+    <div class="section-body current-layout">
+      <div class="current-primary">
+        <h2 id="current-title">In-context learning across model generations.</h2>
+        <p>{{ $research.current.body }}</p>
+        <div class="evidence-note">
+          <span>Current read</span>
+          <p>{{ $research.current.interpretation }}</p>
+        </div>
+      </div>
+      <aside class="method-note">
+        <p class="mini-label">Why this matters</p>
+        <p>A trend in model behavior is not automatically a trend in agent capability. Treating that mismatch as evidence—not inconvenience—is part of the research.</p>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section class="section research-direction" id="direction" aria-labelledby="direction-title">
+  <div class="wrap section-layout">
+    <header class="section-sidebar">
+      <p class="section-index">03</p>
+      <p class="section-label">Direction</p>
+      <a class="sidebar-link" href="{{ "/agenda/" | relURL }}">Full agenda <span aria-hidden="true">↗</span></a>
+    </header>
+    <div class="section-body">
+      <div class="section-intro direction-intro">
+        <h2 id="direction-title">From measuring model behavior to auditing machine-assisted science.</h2>
+        <p>My long-term agenda connects three programs. The third is a forward research direction, not a system I claim to have completed.</p>
+      </div>
+      <ol class="direction-list">
+        {{ range $research.themes }}
+        <li>
+          <span class="direction-number">{{ .number }}</span>
+          <h3>{{ .title }}</h3>
+          <p>{{ .text }}</p>
+        </li>
+        {{ end }}
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="section engineering" id="engineering" aria-labelledby="engineering-title">
+  <div class="wrap section-layout">
+    <header class="section-sidebar">
+      <p class="section-index">04</p>
+      <p class="section-label">Research engineering</p>
+    </header>
+    <div class="section-body">
+      <div class="section-intro">
+        <h2 id="engineering-title">I use implementation to sharpen the question.</h2>
+        <p>Training reproductions, model internals, multimodal data, and tested services—kept in proportion to what each experiment can actually establish.</p>
+      </div>
+      <div class="engineering-list">
+        {{ range $research.engineering }}
+        <article class="engineering-item">
+          <span class="engineering-number">{{ .number }}</span>
+          <div>
+            <p class="mini-label">{{ .label }}</p>
+            <h3>{{ .title }}</h3>
+            <p>{{ .text }}</p>
+          </div>
+        </article>
+        {{ end }}
+      </div>
+      <p class="stack-note"><strong>Working stack</strong> PyTorch · Hugging Face Transformers · JAX · FastAPI · Gradio · Python · SQL · Linux · Git · Docker · SLURM · AWS</p>
+    </div>
+  </div>
+</section>
+
+<section class="contact-section" id="contact" aria-labelledby="contact-title">
+  <div class="wrap contact-layout">
+    <div>
+      <p class="eyebrow">2027 PhD applications · collaborations · research roles</p>
+      <h2 id="contact-title">Let’s work on questions that can survive scrutiny.</h2>
+      <p>I’m open to conversations in reliable AI, model evaluation, research agents, and AI-assisted science.</p>
+    </div>
+    <div class="contact-actions">
+      <a class="contact-primary" href="mailto:{{ .Site.Params.links.email }}">Email me <span aria-hidden="true">↗</span></a>
+      <a href="{{ .Site.Params.links.linktree }}" target="_blank" rel="me noopener noreferrer">Linktree <span aria-hidden="true">↗</span></a>
+      <div class="discord-contact"><span>Discord</span><strong>{{ .Site.Params.links.discord }}</strong></div>
+    </div>
+  </div>
+</section>
+{{ end }}

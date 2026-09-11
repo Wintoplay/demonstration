@@ -1,0 +1,8 @@
+{{ define "main" }}
+<article class="generic-page wrap">
+  <p class="eyebrow">Note</p>
+  <h1>{{ .Title }}</h1>
+  <p class="small-label">{{ .Date.Format "2 January 2006" }}</p>
+  <div class="generic-content">{{ .Content }}</div>
+</article>
+{{ end }}

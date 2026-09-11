@@ -1,0 +1,14 @@
+<header class="site-header">
+  <div class="wrap nav-inner">
+    <a class="site-mark" href="{{ "/" | relURL }}" aria-label="Teerapol Saengsukhiran home">
+      <span class="monogram" aria-hidden="true">TS</span>
+      <span class="site-mark-name">Teerapol Saengsukhiran</span>
+    </a>
+    <nav class="primary-nav" aria-label="Primary navigation">
+      <a class="nav-link{{ if .IsHome }} is-current{{ end }}" href="{{ "/" | relURL }}#publications"{{ if .IsHome }} aria-current="page"{{ end }}>Research</a>
+      <a class="nav-link{{ if eq .Section "agenda" }} is-current{{ end }}" href="{{ "/agenda/" | relURL }}"{{ if eq .Section "agenda" }} aria-current="page"{{ end }}>Agenda</a>
+      <a class="nav-link" href="{{ "cv/Teerapol_Saengsukhiran_CV.pdf" | relURL }}">CV <span aria-hidden="true">↗</span></a>
+      <a class="nav-link" href="{{ "/" | relURL }}#contact">Contact</a>
+    </nav>
+  </div>
+</header>

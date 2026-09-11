@@ -1,0 +1,97 @@
+publications:
+  - year: "2026"
+    status: "Published"
+    role: "First author"
+    title: "Evaluating Perspectival Biases in Cross-Modal Retrieval"
+    venue: "Findings of ACL 2026"
+    pages: "pp. 36018–36049"
+    summary: >-
+      Introduces the 3XCM benchmark to separate prevalence bias from association
+      bias in cross-modal retrieval across languages and cultures.
+    contribution: >-
+      I designed evaluation methods for prevalence and association bias,
+      co-developed DLBKL, and designed culturally parallel image–text evaluation data.
+    plain_language: >-
+      The central question is simple: whose perspective is a retrieval system
+      quietly using when it decides what looks relevant?
+    links:
+      - label: "ACL Anthology"
+        url: "https://aclanthology.org/2026.findings-acl.1795/"
+      - label: "arXiv"
+        url: "https://arxiv.org/abs/2510.26861"
+  - year: "2024"
+    status: "Published"
+    role: "Co-author"
+    title: "DataDecon: Data Cleansing Tools for Large Language Model with Efficient Decontamination Techniques"
+    venue: "iSAI-NLP 2024"
+    pages: "IEEE"
+    summary: >-
+      Presents open data-cleansing and decontamination tools alongside a reproducible
+      pipeline for constructing OpenThaiGPT from open datasets.
+    contribution: >-
+      A large collaborative work on reproducible Thai language-model construction.
+      I list it here as a co-authored publication without assigning an unsupported individual role.
+    links:
+      - label: "DOI"
+        url: "https://doi.org/10.1109/iSAI-NLP64410.2024.10799278"
+      - label: "Record"
+        url: "https://murex.mahidol.ac.th/en/publications/datadecon-data-cleansing-tools-for-large-language-model-with-effi/"
+
+current:
+  status: "Ongoing"
+  title: "In-context learning across model generations"
+  body: >-
+    I am investigating how in-context learning changes across successive
+    generations of language models, and whether observed trends extend to agentic
+    task performance. Current evidence does not establish a robust connection.
+  interpretation: >-
+    That gap is useful scientific information: it keeps a compelling capability
+    curve from becoming a stronger claim than the experiments support, and motivates
+    closer analysis of what transfers from model behavior to agent behavior.
+
+themes:
+  - number: "01"
+    title: "Evaluation and hidden failure modes"
+    text: >-
+      Build evaluations that expose prevalence, association, leakage, and other
+      failures that a single benchmark score can hide.
+  - number: "02"
+    title: "Model evolution and generalization"
+    text: >-
+      Study how models acquire and use knowledge across generations, objectives,
+      modalities, and changing inference conditions.
+  - number: "03"
+    title: "Auditable autonomous research"
+    text: >-
+      Develop research systems that connect claims to evidence, try to falsify
+      results, and leave behind a replayable record of scientific decisions.
+
+engineering:
+  - number: "01"
+    label: "Implementation"
+    title: "GPT-2 reproduction and optimizer experiments"
+    text: >-
+      Reimplemented GPT-2 124M training and explored SwiGLU, RoPE, Muon, and
+      autoregressive, masked-language-modeling, and masked-autoencoder-style objectives.
+      I also implemented Muon variants and experimented with coefficient modifications;
+      that work was exploratory and small-scale.
+  - number: "02"
+    label: "Multimodal"
+    title: "Thai multimodal and OCR research"
+    text: >-
+      Trained and evaluated multimodal language models for Thai cultural and
+      visual-document understanding, including Thai OCR robustness and synthetic
+      multimodal instruction data.
+  - number: "03"
+    label: "Generative modeling"
+    title: "Diffusion, flow matching, and Transition Matching"
+    text: >-
+      Studied these methods through paper reading, implementation, and graduate
+      lab discussions, including components of Transition Matching.
+  - number: "04"
+    label: "Applied systems"
+    title: "Medical SOAP-note agent"
+    text: >-
+      Built an LLM-based agent for medical SOAP notes and a tested FastAPI
+      streaming service with modular components, unit tests, and simulated triage
+      conversations.

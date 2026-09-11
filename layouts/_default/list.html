@@ -1,0 +1,14 @@
+{{ define "main" }}
+<section class="generic-page wrap">
+  <p class="eyebrow">Notes</p>
+  <h1>{{ .Title }}</h1>
+  {{ with .Content }}<div class="generic-content">{{ . }}</div>{{ end }}
+  {{ range .Pages }}
+    <article class="generic-entry">
+      <p class="small-label">{{ .Date.Format "2 January 2006" }}</p>
+      <h2><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
+      <p>{{ .Summary }}</p>
+    </article>
+  {{ end }}
+</section>
+{{ end }}

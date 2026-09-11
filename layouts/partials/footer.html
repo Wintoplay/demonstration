@@ -1,0 +1,20 @@
+<footer class="site-footer">
+  <div class="wrap footer-main">
+    <div class="footer-identity">
+      <span class="monogram" aria-hidden="true">TS</span>
+      <div><strong>Teerapol Saengsukhiran</strong><span>Machine Learning Researcher · Bangkok</span></div>
+    </div>
+    <nav class="footer-links" aria-label="Contact and professional profiles">
+      <a href="mailto:{{ .Site.Params.links.email }}">Email</a>
+      <a href="{{ .Site.Params.links.github }}" target="_blank" rel="me noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+      <a href="{{ .Site.Params.links.scholar }}" target="_blank" rel="me noopener noreferrer">Scholar <span aria-hidden="true">↗</span></a>
+      <a href="{{ .Site.Params.links.linkedin }}" target="_blank" rel="me noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
+      <a href="{{ .Site.Params.links.linktree }}" target="_blank" rel="me noopener noreferrer">Linktree <span aria-hidden="true">↗</span></a>
+    </nav>
+    <div class="footer-discord"><span>Discord</span><strong>{{ .Site.Params.links.discord }}</strong></div>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>© {{ now.Format "2006" }} Teerapol Saengsukhiran</span>
+    <span>Last updated {{ .Site.Params.lastUpdated | time.Format "2 January 2006" }}</span>
+  </div>
+</footer>

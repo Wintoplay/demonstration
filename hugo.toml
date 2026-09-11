@@ -1,31 +1,30 @@
-baseURL = "https://Wintoplay.github.io/"
-title = "My Blog"
-theme = "PaperMod"
-
+baseURL = "https://wintoplay.github.io/"
+title = "Teerapol Saengsukhiran — Machine Learning Researcher"
 languageCode = "en-us"
 enableRobotsTXT = true
-
-[pagination]
-  pagerSize = 5
+canonifyURLs = false
+disableKinds = ["taxonomy", "term"]
 
 [params]
-  defaultTheme = "auto"
-  ShowReadingTime = true
-  ShowShareButtons = false
-  ShowPostNavLinks = true
-  ShowBreadCrumbs = true
-  ShowCodeCopyButtons = true
+  author = "Teerapol Saengsukhiran"
+  description = "Teerapol Saengsukhiran studies how foundation models learn, generalize, and fail, with a long-term agenda in auditable autonomous research."
+  lastUpdated = 2026-09-11T00:00:00+07:00
 
-[menu]
+  [params.links]
+    email = "teerapol.saengsukhiran.win@gmail.com"
+    github = "https://github.com/Wintoplay"
+    scholar = "https://scholar.google.com/citations?hl=en&user=xOlsFngAAAAJ"
+    linkedin = "https://www.linkedin.com/in/teerapol-saengsukhiran-87b105213/"
+    linktree = "https://linktr.ee/teerapol.saengsukhiran.win"
+    discord = "anotherwin"
+    acl = "https://aclanthology.org/2026.findings-acl.1795/"
+    arxiv = "https://arxiv.org/abs/2510.26861"
 
-  [[menu.main]]
-    identifier = "posts"
-    name = "Posts"
-    url = "/posts/"
-    weight = 10
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true
 
-  [[menu.main]]
-    identifier = "tags"
-    name = "Tags"
-    url = "/tags/"
-    weight = 20
+[sitemap]
+  changefreq = "monthly"
+  priority = 0.5

@@ -1,0 +1,8 @@
+{{ define "main" }}
+<section class="not-found wrap" aria-labelledby="not-found-heading">
+  <p class="eyebrow">404 / Missing page</p>
+  <h1 id="not-found-heading">This page did not survive the audit.</h1>
+  <p>The address may be outdated, or the claim may not have been published yet.</p>
+  <a class="button button-primary" href="{{ "/" | relURL }}">Return home <span aria-hidden="true">↗</span></a>
+</section>
+{{ end }}

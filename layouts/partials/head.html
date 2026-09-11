@@ -1,0 +1,41 @@
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#11141a">
+  <meta name="description" content="{{ with .Description }}{{ . }}{{ else }}{{ .Site.Params.description }}{{ end }}">
+  <meta name="author" content="{{ .Site.Params.author }}">
+  <title>{{ if .IsHome }}{{ .Site.Title }}{{ else }}{{ .Title }} · {{ .Site.Params.author }}{{ end }}</title>
+  <link rel="canonical" href="{{ .Permalink }}">
+  <link rel="icon" href="{{ "favicon.svg" | relURL }}" type="image/svg+xml">
+
+  <meta property="og:type" content="{{ if .IsHome }}website{{ else }}article{{ end }}">
+  <meta property="og:site_name" content="{{ .Site.Params.author }}">
+  <meta property="og:title" content="{{ if .IsHome }}{{ .Site.Title }}{{ else }}{{ .Title }} · {{ .Site.Params.author }}{{ end }}">
+  <meta property="og:description" content="{{ with .Description }}{{ . }}{{ else }}{{ .Site.Params.description }}{{ end }}">
+  <meta property="og:url" content="{{ .Permalink }}">
+  <meta property="og:image" content="{{ "og-card.png" | absURL }}">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Teerapol Saengsukhiran — Machine learning researcher">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{{ if .IsHome }}{{ .Site.Title }}{{ else }}{{ .Title }} · {{ .Site.Params.author }}{{ end }}">
+  <meta name="twitter:description" content="{{ with .Description }}{{ . }}{{ else }}{{ .Site.Params.description }}{{ end }}">
+  <meta name="twitter:image" content="{{ "og-card.png" | absURL }}">
+
+  <link rel="stylesheet" href="{{ "css/site.css" | relURL }}">
+
+  {{- $schema := dict
+    "@context" "https://schema.org"
+    "@type" "Person"
+    "name" .Site.Params.author
+    "url" .Site.BaseURL
+    "jobTitle" "Machine-learning researcher and M.Eng. student in Computer Engineering"
+    "email" (printf "mailto:%s" .Site.Params.links.email)
+    "homeLocation" (dict "@type" "Place" "name" "Bangkok, Thailand")
+    "affiliation" (dict "@type" "CollegeOrUniversity" "name" "Chulalongkorn University")
+    "alumniOf" (slice (dict "@type" "CollegeOrUniversity" "name" "Chulalongkorn University") (dict "@type" "CollegeOrUniversity" "name" "Sirindhorn International Institute of Technology, Thammasat University"))
+    "sameAs" (slice .Site.Params.links.github .Site.Params.links.scholar .Site.Params.links.linkedin .Site.Params.links.linktree)
+  -}}
+  <script type="application/ld+json">{{ $schema | jsonify | safeJS }}</script>
+</head>

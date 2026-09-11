@@ -1,0 +1,17 @@
+{{ define "main" }}
+<article class="agenda-page">
+  <header class="agenda-header">
+    <div class="wrap agenda-header-grid">
+      <div>
+        <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span>Research agenda / proposed direction</p>
+        <h1>{{ .Title }}</h1>
+        <p class="agenda-thesis">Research agents should not merely produce plausible papers. They should trace evidence, reproduce results, search for contradictions, and try to falsify claims.</p>
+      </div>
+      <aside class="agenda-aside"><span class="aside-index">01</span><p>The goal is not automated confidence. It is accountable progress.</p></aside>
+    </div>
+  </header>
+  <div class="wrap agenda-content">
+    {{ .Content }}
+  </div>
+</article>
+{{ end }}
